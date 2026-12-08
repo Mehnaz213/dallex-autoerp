@@ -1,0 +1,6 @@
+{
+  "name": "SaudiDoc ERP — Document AI & Customer Master",
+  "description": "Saudi Company Document AI Extraction and ERP Customer Auto-Population platform with bilingual EN/AR National Address mapping, ZATCA VAT lookup, and field-level provenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
